@@ -9,7 +9,7 @@
   <a href="https://heyaditya.online/">Portfolio</a> ·
   <a href="https://github.com/adiityachoudhary">GitHub</a> ·
   <a href="https://www.linkedin.com/in/adiityachoudhary/">LinkedIn</a> ·
-  <a href="mailto:caditya965@gmail.com">Email</a>
+  <a href="mailto:adiitya.tech@gmail.com">Email</a>
 </p>
 
 ---
@@ -67,7 +67,7 @@ My background includes front-end development, software development, social media
 ## Find Me Online
 
 - **Portfolio:** [heyaditya.online](https://heyaditya.online/)
-- **Email:** [caditya965@gmail.com](mailto:caditya965@gmail.com)
+- **Email:** [adiitya.tech@gmail.com](mailto:adiitya.tech@gmail.com)
 - **Phone:** [+91 75430 30142](tel:+917543030142)
 - **GitHub:** [@adiityachoudhary](https://github.com/adiityachoudhary)
 - **LinkedIn:** [Aditya Choudhary](https://www.linkedin.com/in/adiityachoudhary/)
