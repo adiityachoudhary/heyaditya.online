@@ -1,158 +1,109 @@
-# Aditya Choudhary
+<h1 align="center">Aditya Choudhary</h1>
 
-**Web Developer · Performance Marketer**
+<p align="center">
+  <strong>Web Developer · Performance Marketer</strong><br>
+  Building responsive digital experiences and helping the right people find them.
+</p>
 
-Personal portfolio: **[heyaditya.online](https://heyaditya.online/)**
-
-I work across web development and digital marketing, combining website development, user experience, analytics, and online growth. This portfolio brings together my background, skills, selected projects, and interactive web experiments.
-
-[Website](https://heyaditya.online/) · [GitHub](https://github.com/adiityachoudhary) · [LinkedIn](https://www.linkedin.com/in/adiityachoudhary/) · [Email](mailto:caditya965@gmail.com)
+<p align="center">
+  <a href="https://heyaditya.online/">Portfolio</a> ·
+  <a href="https://github.com/adiityachoudhary">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/adiityachoudhary/">LinkedIn</a> ·
+  <a href="mailto:caditya965@gmail.com">Email</a>
+</p>
 
 ---
 
-## About
+## About Me
 
-This repository contains the source code for my personal portfolio. It introduces my work and experience, presents selected development and analytics projects, and includes interactive sections and browser-based utilities.
+I'm Aditya Choudhary, a web developer and performance marketer based in **Patna, India**. My work brings together front-end development, digital marketing, analytics, and user experience.
 
-The website includes:
+I enjoy building responsive interfaces, solving problems through code, and looking beyond the website itself: how people discover a business, what makes them stay, and what encourages them to take action.
 
-- **Hero:** introduction, calls to action, and an interactive tile wall.
-- **Work:** featured projects, descriptions, technology tags, and project links.
-- **Growth:** an interactive customer-journey diagnostic covering Search, Page, Enquiry, and Customer stages.
-- **About:** professional journey, education, and certification.
-- **Toolkit:** development, analytics, and marketing skills.
-- **Contact:** enquiry options that help visitors prepare a message.
+My background includes front-end development, software development, social media campaigns, and data analytics training.
 
-## Skills and tools
+## Experience
 
-**Web development:** HTML, CSS, JavaScript, Bootstrap, responsive UI development, UI/UX fundamentals.
+- **Front-End Development | Mania Group of Technology, Patna**  
+  *2023 – Present*  
+  Work with HTML, CSS, JavaScript, and Bootstrap to develop responsive user interfaces and improve front-end components.
 
-**Programming:** C, C++, Java, Python, Data Structures and Algorithms.
+- **Software Development | Tequed Labs, Bangalore (Remote)**  
+  *2021 – 2022*  
+  Worked with a software development team and gained experience with Java, SQL, collaborative development, and software design.
 
-**Data and analytics:** SQL, Tableau, Power BI, Excel, data analytics.
+- **Social Media Team | ActionAid India**  
+  *2020 – 2021*  
+  Contributed to social media campaigns focused on awareness and fundraising during the COVID-19 pandemic.
 
-**Tools:** Git, GitHub, Visual Studio Code.
+## Education
+
+- **Master of Computer Applications (MCA)** | 2022 – 2024  
+  Lalit Narayan Mishra Institute of Economic Development and Social Change, Patna
+
+- **Bachelor of Computer Applications (BCA)** | 2018 – 2021  
+  Lalit Narayan Mishra Institute of Economic Development and Social Change, Patna
+
+- **Intermediate** | 2016 – 2018  
+  R. P. S. College, Patna
+
+- **Matriculation** | 2016  
+  St Albert's High School, Patna
+
+## Certifications
+
+- **Deloitte Australia Data Analytics Job Simulation | Forage** — June 2025  
+  Created a Tableau data dashboard and used Excel to classify data and draw business conclusions, with exposure to data analysis and forensic technology.
+
+- **Google Digital Marketing Certification | Google Digital Unlocked and The Open University**  
+  Training in SEO, SEM, social media, content marketing, and analytics.
+
+## Skills
+
+| Area | Skills |
+|---|---|
+| Web development | HTML, CSS, JavaScript, Bootstrap, Tailwind CSS |
+| Programming | C, C++, Java, Python, PHP, Data Structures and Algorithms |
+| Databases | SQL, MySQL |
+| Data and reporting | Tableau, Power BI, Excel, data analytics |
+| Digital marketing | SEO, SEM, social media, content marketing, paid media, analytics |
+| Tools | Git, GitHub, Visual Studio Code |
 
 ## Projects
 
-| Project | What it does | Technologies / link |
+| Project | Overview | Technologies / Link |
 |---|---|---|
-| Water Delivery E-Commerce | Online shop concept with product options, cart quantity controls, and checkout flow. | HTML, CSS, JavaScript · [Demo](https://adiityachoudhary.github.io/Ecommerce_Website/) |
-| Data Analytics Dashboards | Dashboards exploring sales trends and customer patterns. | Tableau, Power BI, Excel · [GitHub](https://github.com/adiityachoudhary/data_analytics) |
-| Farm Management System | Database-backed management of crop, labour, and inventory records. | PHP, MySQL |
-| Airline Reservation System | Desktop reservation application with a graphical interface. | Java, AWT, Swing |
-| Chessboard | Browser chessboard with move highlighting and game-state handling. | HTML, CSS, JavaScript · [Open](https://heyaditya.online/chess.html) |
-| Sliding Puzzle | Picture puzzle with solvable shuffles, move count, and timer. | HTML, CSS, JavaScript · [Play](https://heyaditya.online/puzzle/puzzle.html) |
-| Word Counter | Live word, character, and reading-time utility. | HTML, CSS, JavaScript · [Open](https://heyaditya.online/word_counter/index.html) |
-| To-Do List | Task manager with saved tasks and filters. | HTML, CSS, JavaScript · [Open](https://heyaditya.online/todo/index.html) |
-| PAC-MAN | Standalone browser game based on an open-source project. | HTML, CSS, JavaScript · [Play](https://heyaditya.online/pacman.html) |
+| **Personal Portfolio** | My portfolio featuring selected work, an interactive hero, professional background, and a growth-focused customer journey section. | HTML, CSS, JavaScript · [Visit website](https://heyaditya.online/) |
+| **Water Delivery E-Commerce Website** | Online shop interface with product options, cart quantity controls, and checkout flow. | HTML, CSS, JavaScript · [Live demo](https://adiityachoudhary.github.io/Ecommerce_Website/) |
+| **Data Analytics Dashboards** | Dashboards presenting sales trends and customer patterns. | Tableau, Power BI, Excel · [GitHub repository](https://github.com/adiityachoudhary/data_analytics) |
+| **Farm Management System** | CRUD-based system for managing crop, labour, and inventory records with authentication. | PHP, MySQL |
+| **Airline Reservation System** | Desktop reservation application with a graphical interface. | Java, AWT, Swing |
+| **Chessboard** | Browser-based chess project with move highlighting and game-state handling. | HTML, CSS, JavaScript · [Open chess](https://heyaditya.online/chess.html) |
+| **Sliding Puzzle** | Interactive picture puzzle with solvable shuffles, move counter, and timer. | HTML, CSS, JavaScript · [Play](https://heyaditya.online/puzzle/puzzle.html) |
+| **Word Counter** | Text utility that counts words and characters and provides reading-time information. | HTML, CSS, JavaScript · [Open tool](https://heyaditya.online/word_counter/index.html) |
+| **To-Do List** | Browser-based task list with saved tasks and filters. | HTML, CSS, JavaScript · [Open tool](https://heyaditya.online/todo/index.html) |
+| **PAC-MAN** | Browser game based on an open-source project. | HTML, CSS, JavaScript · [Play](https://heyaditya.online/pacman.html) |
 
-## Technology and architecture
+## What I Like Working On
 
-The portfolio is a static website built with:
+- Creating clean, responsive, and accessible websites.
+- Improving website visibility through search and performance marketing.
+- Using analytics to understand user behaviour and make better decisions.
+- Building useful browser-based tools and interactive projects.
+- Learning new technologies and improving how digital experiences work.
 
-- HTML, CSS, and JavaScript ES modules.
-- Node.js for content generation and validation.
-- Matter.js, included locally, for interactive physics.
-- Mona Sans, included locally, for typography.
-- GitHub Actions and GitHub Pages for deployment.
+## Find Me Online
 
-There is no front-end framework or npm dependency installation required by the current build.
+- **Portfolio:** [heyaditya.online](https://heyaditya.online/)
+- **Email:** [caditya965@gmail.com](mailto:caditya965@gmail.com)
+- **Phone:** [+91 75430 30142](tel:+917543030142)
+- **GitHub:** [@adiityachoudhary](https://github.com/adiityachoudhary)
+- **LinkedIn:** [Aditya Choudhary](https://www.linkedin.com/in/adiityachoudhary/)
+- **Instagram:** [@adiityachoudhary](https://www.instagram.com/adiityachoudhary/)
+- **X:** [@adiityachoudhry](https://twitter.com/adiityachoudhry)
 
-## Repository structure
+---
 
-```text
-.
-├── .github/workflows/deploy.yml
-├── assets/
-│   ├── css/                 # Base, section, tile and design-token styles
-│   ├── fonts/               # Mona Sans and font licence
-│   ├── img/                 # Profile and social preview images
-│   ├── js/                  # Website interactions
-│   └── vendor/              # Local Matter.js library
-├── content/
-│   ├── site.js              # Profile, navigation, about and contact content
-│   ├── projects.js          # Featured project information
-│   └── growth.js            # Growth section content and scenarios
-├── src/
-│   ├── art.mjs              # Project and tile illustrations
-│   ├── template.mjs         # Main page template
-│   └── Aditya Choudhary resume.pdf
-├── puzzle/
-├── todo/
-├── word_counter/
-├── Resume.html
-├── contact.html
-├── chess.html
-├── pacman.html
-├── index.html               # Generated homepage
-├── sitemap.xml              # Generated sitemap
-├── build.mjs                # Build and validation script
-├── package.json
-└── README.md
-```
-
-## Run locally
-
-**Requirements:** Node.js 18 or newer and a modern browser.
-
-```bash
-git clone https://github.com/adiityachoudhary/portfolio.git
-cd portfolio
-node build.mjs
-```
-
-Or run the build through the npm script:
-
-```bash
-npm run build
-```
-
-Open `index.html` in a browser, or use the Visual Studio Code Live Server extension to preview the site locally.
-
-The build script generates `index.html` and `sitemap.xml`, and validates project data, links, illustrations, colour tokens, growth scenarios, and the configured resume file.
-
-## Update content
-
-Most portfolio content is maintained separately from the generated page:
-
-| Update | File |
-|---|---|
-| Name, role, contact details, social links, hero and about content | `content/site.js` |
-| Featured projects, descriptions, technologies and links | `content/projects.js` |
-| Growth diagnostic content and scenarios | `content/growth.js` |
-| Colours and design tokens | `assets/css/tokens.css` |
-| Main layout and page markup | `src/template.mjs` |
-| Illustrations | `src/art.mjs` |
-| Interactions | `assets/js/` |
-| Resume PDF | `src/Aditya Choudhary resume.pdf` |
-
-After editing content or template files, run `node build.mjs` again. Avoid editing generated `index.html` directly because the next build overwrites it.
-
-## Deployment
-
-The repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. It runs on pushes to `main` or manual dispatch, builds the site with Node.js 22, and deploys the generated files to GitHub Pages.
-
-For GitHub Pages, set the repository's **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
-
-**Canonical domain:** The supplied `content/site.js` currently sets the site URL to `https://adiityachoudhary.github.io/portfolio/`, while the public portfolio is `https://heyaditya.online/`. If the custom domain is the canonical address, update `site.url` in `content/site.js` to `https://heyaditya.online/`, rebuild, and deploy. Confirm the custom-domain and DNS settings before changing hosting configuration.
-
-## Credits and licensing
-
-- **Mona Sans:** font by GitHub; see `assets/fonts/LICENSE.txt`.
-- **Matter.js:** locally included third-party library; retain its licence and copyright notices.
-- **PAC-MAN:** based on the open-source game by Dale Harvey.
-
-No repository-wide licence file was present in the supplied project archive. Unless a licence is added, original portfolio code and assets should be treated as all rights reserved. Third-party components remain under their respective licences.
-
-## Contact
-
-**Aditya Choudhary**
-
-- Website: [heyaditya.online](https://heyaditya.online/)
-- Email: [caditya965@gmail.com](mailto:caditya965@gmail.com)
-- Phone: [+91 75430 30142](tel:+917543030142)
-- GitHub: [adiityachoudhary](https://github.com/adiityachoudhary)
-- LinkedIn: [adiityachoudhary](https://www.linkedin.com/in/adiityachoudhary/)
-- Instagram: [adiityachoudhary](https://www.instagram.com/adiityachoudhary/)
-- X: [@adiityachoudhry](https://twitter.com/adiityachoudhry)
+<p align="center">
+  <em>Code, creativity, curiosity, and continuous learning.</em>
+</p>
