@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word counter | Aditya Choudhary</title>
+  <meta name="description" content="Count words, characters and reading time as you type, and see the words you use most.">
+  <meta name="theme-color" content="#0c2467">
+  <link rel="canonical" href="https://adiityachoudhary.github.io/portfolio/word_counter/index.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/play.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><i></i><i></i></div>
+  <div class="play">
+    <header class="play-top glass"><a href="../index.html#work"><span aria-hidden="true">&larr;</span> All work</a><h1>Word counter</h1></header>
+    <main class="play-main">
+      <div class="glass pad"><label class="sr" for="draft">Your text</label><textarea class="field draft" id="draft" placeholder="Paste or type your text here"></textarea></div>
+      <div class="side glass"><div class="stats"><p class="stat"><b class="big" id="words">0</b><span>words</span></p><p class="stat"><b class="big" id="chars">0</b><span>characters</span></p><p class="stat"><b class="big" id="lines">0</b><span>sentences</span></p><p class="stat"><b class="big" id="read">0:00</b><span>reading time</span></p></div><div><h2 style="font-size:18px;font-stretch:100%;letter-spacing:0;margin-bottom:10px">Most used words</h2><ul class="top-words" id="top"></ul><p class="hint" id="none">They show up here once you write a little.</p></div></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

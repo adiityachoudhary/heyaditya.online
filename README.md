@@ -1,80 +1,49 @@
-<h1 align="center">Aditya Choudhary</h1>
+# Aditya Choudhary: portfolio
 
-<p align="center">
-  <strong>Developer· Data Analyst · Performance Marketer</strong><br>
-  Building responsive digital experiences and helping the right people find them.
-</p>
+A fast static site with no framework and nothing to install. Open `index.html` to view it.
 
-<p align="center">
-  <a href="https://heyaditya.online/">Portfolio</a> ·
-  <a href="https://github.com/adiityachoudhary">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/adiityachoudhary/">LinkedIn</a> ·
-  <a href="mailto:adiitya.tech@gmail.com">Email</a>
-</p>
+## Change something
 
----
+| I want to change | Open this file |
+| --- | --- |
+| Name, links, headings, hero tiles, about, timeline, skills, contact options | `content/site.js` |
+| Projects | `content/projects.js` |
+| The growth section and its advice | `content/growth.js` |
+| Colours, glass strength, corner radius, font | `assets/css/tokens.css` |
+| Illustrations | `src/art.mjs` |
+| Photo | replace `assets/img/aditya.webp` (880 x 1100) and `assets/img/aditya-small.webp` (370 x 450) |
+| Contact form | `web3formsKey` in `content/site.js` (free key from https://web3forms.com, created with the inbox that should receive messages) |
+| Resume | replace the PDF in `src/`, or change its path in `content/site.js` |
 
-## About Me
+After editing anything in `content/` or `src/`, rebuild the page:
 
-I'm Aditya Choudhary, a web developer, data analyst and performance marketer based in **India**. My work brings together front-end development, digital marketing, analytics, and user experience.
+```
+node build.mjs
+```
 
-I enjoy building responsive interfaces, solving problems through code, and looking beyond the website itself: how people discover a business, what makes them stay, and what encourages them to take action.
+You need [Node](https://nodejs.org) 18 or newer. If something is missing or misspelled, the build says what to fix and leaves the live page alone. CSS and JavaScript edits need no build. Do not edit `index.html` by hand, because the next build replaces it.
 
-My background includes front-end development, software development, social media campaigns, and data analytics training.
+## Add a project
 
-## Certifications
+Copy one block in `content/projects.js`, give it a new `id`, and rebuild. The card, its window, the filter button and the progress bars are made for you. To show it on the hero wall too, point a tile at it in `content/site.js` with `to: "project:your-id"`.
 
-- **Deloitte Australia Data Analytics Job Simulation | Forage** — June 2025  
-  Created a Tableau data dashboard and used Excel to classify data and draw business conclusions, with exposure to data analysis and forensic technology.
+## Put it online
 
-- **Google Digital Marketing Certification | Google Digital Unlocked and The Open University**  
-  Training in SEO, SEM, social media, content marketing, and analytics.
+Copy these files over the existing `portfolio` repository and push to `main`. The old addresses still work: `Resume.html` and `contact.html` forward to the new sections.
 
-## Skills
+- **Simplest:** keep GitHub Pages as it is (deploy from branch). Run the build before you push.
+- **Edit straight on GitHub:** in Settings > Pages, set Source to GitHub Actions. From then on every saved edit is built and published for you.
 
-| Area | Skills |
-|---|---|
-| Web development | HTML, CSS, JavaScript, Bootstrap, Tailwind CSS |
-| Programming | C, C++, Java, Python, PHP, Data Structures and Algorithms |
-| Databases | SQL, MySQL |
-| Data and reporting | Tableau, Power BI, Excel, data analytics |
-| Digital marketing | SEO, SEM, social media, content marketing, paid media, analytics |
-| Tools | Git, GitHub, Visual Studio Code |
+## Folders
 
-## Projects
+```
+content/      all the words and lists
+src/          page template, illustrations, resume PDF
+assets/css/   tokens (design settings), base, tiles, sections, play
+assets/js/    core, hero, work, growth, about, contact, chess
+puzzle/ todo/ word_counter/ chess.html    apps that run in the browser
+```
 
-| Project | Overview | Technologies / Link |
-|---|---|---|
-| **Personal Portfolio** | My portfolio featuring selected work, an interactive hero, professional background, and a growth-focused customer journey section. | HTML, CSS, JavaScript · [Visit website](https://heyaditya.online/) |
-| **Water Delivery E-Commerce Website** | Online shop interface with product options, cart quantity controls, and checkout flow. | HTML, CSS, JavaScript · [Live demo](https://adiityachoudhary.github.io/Ecommerce_Website/) |
-| **Data Analytics Dashboards** | Dashboards presenting sales trends and customer patterns. | Tableau, Power BI, Excel · [GitHub repository](https://github.com/adiityachoudhary/data_analytics) |
-| **Farm Management System** | CRUD-based system for managing crop, labour, and inventory records with authentication. | PHP, MySQL |
-| **Airline Reservation System** | Desktop reservation application with a graphical interface. | Java, AWT, Swing |
-| **Chessboard** | Browser-based chess project with move highlighting and game-state handling. | HTML, CSS, JavaScript · [Open chess](https://heyaditya.online/chess.html) |
-| **Sliding Puzzle** | Interactive picture puzzle with solvable shuffles, move counter, and timer. | HTML, CSS, JavaScript · [Play](https://heyaditya.online/puzzle/puzzle.html) |
-| **Word Counter** | Text utility that counts words and characters and provides reading-time information. | HTML, CSS, JavaScript · [Open tool](https://heyaditya.online/word_counter/index.html) |
-| **To-Do List** | Browser-based task list with saved tasks and filters. | HTML, CSS, JavaScript · [Open tool](https://heyaditya.online/todo/index.html) |
-| **PAC-MAN** | Browser game based on an open-source project. | HTML, CSS, JavaScript · [Play](https://heyaditya.online/pacman.html) |
+## Credits
 
-## What I Like Working On
-
-- Creating clean, responsive, and accessible websites.
-- Improving website visibility through search and performance marketing.
-- Using analytics to understand user behaviour and make better decisions.
-- Building useful browser-based tools and interactive projects.
-- Learning new technologies and improving how digital experiences work.
-
-## Find Me Online
-
-- **Portfolio:** [heyaditya.online](https://heyaditya.online/)
-- **Email:** [adiitya.tech@gmail.com](mailto:adiitya.tech@gmail.com)
-- **GitHub:** [@adiityachoudhary](https://github.com/adiityachoudhary)
-- **LinkedIn:** [Aditya Choudhary](https://www.linkedin.com/in/adiityachoudhary/)
-- **Instagram:** [@adiityachoudhary](https://www.instagram.com/adiityachoudhary/)
-- **X:** [@adiityachoudhry](https://twitter.com/adiityachoudhry)
-
----
-
-<p align="center">
-  <em>Code, creativity, curiosity, and continuous learning.</em>
-</p>
+Mona Sans by GitHub (SIL Open Font License). Matter.js by Liam Brummitt (MIT). `pacman.html` is based on the open-source game by Dale Harvey and is not listed as a project.

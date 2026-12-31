@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sliding puzzle | Aditya Choudhary</title>
+  <meta name="description" content="A fifteen-piece sliding puzzle that is always solvable. Play it by tap or arrow keys.">
+  <meta name="theme-color" content="#0c2467">
+  <link rel="canonical" href="https://adiityachoudhary.github.io/portfolio/puzzle/puzzle.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/play.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><i></i><i></i></div>
+  <div class="play">
+    <header class="play-top glass"><a href="../index.html#work"><span aria-hidden="true">&larr;</span> All work</a><h1>Sliding puzzle</h1></header>
+    <main class="play-main">
+      <div class="glass pad"><div class="fifteen" id="fifteen" role="group" aria-label="Puzzle"></div></div>
+      <div class="side glass"><div class="stats"><p class="stat"><b class="big" id="moves">0</b><span>moves</span></p><p class="stat"><b class="big" id="time">0:00</b><span>time</span></p></div><p class="hint" id="say" role="status">Tap a piece beside the gap, or use the arrow keys. Rebuild the picture to win.</p><button class="btn btn-solid" id="mix" type="button">Shuffle again</button></div>
+    </main>
+  </div>
+  <script src="puzzle.js"></script>
+</body>
+</html>

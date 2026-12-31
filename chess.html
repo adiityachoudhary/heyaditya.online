@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chessboard | Aditya Choudhary</title>
+  <meta name="description" content="A two-player chessboard for the browser that lights up every legal move.">
+  <meta name="theme-color" content="#0c2467">
+  <link rel="canonical" href="https://adiityachoudhary.github.io/portfolio/chess.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/play.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><i></i><i></i></div>
+  <div class="play">
+    <header class="play-top glass"><a href="index.html#work"><span aria-hidden="true">&larr;</span> All work</a><h1>Chessboard</h1></header>
+    <main class="play-main">
+      <div class="glass pad"><div class="board" id="board" role="group" aria-label="Chessboard"></div></div>
+      <div class="side glass"><p class="big" id="status" role="status">White to move</p><p class="hint">Two players, one screen. Pick a piece to see where it can go. This is a casual board, so castling and en passant are left out, and pawns become queens.</p><button class="btn btn-solid" id="undo" type="button">Undo</button><button class="btn glass" id="reset" type="button">New game</button></div>
+    </main>
+  </div>
+  <script src="assets/js/chess.js"></script>
+</body>
+</html>
