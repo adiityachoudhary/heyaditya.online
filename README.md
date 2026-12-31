@@ -68,7 +68,6 @@ My background includes front-end development, software development, social media
 
 - **Portfolio:** [heyaditya.online](https://heyaditya.online/)
 - **Email:** [adiitya.tech@gmail.com](mailto:adiitya.tech@gmail.com)
-- **Phone:** [+91 75430 30142](tel:+917543030142)
 - **GitHub:** [@adiityachoudhary](https://github.com/adiityachoudhary)
 - **LinkedIn:** [Aditya Choudhary](https://www.linkedin.com/in/adiityachoudhary/)
 - **Instagram:** [@adiityachoudhary](https://www.instagram.com/adiityachoudhary/)
