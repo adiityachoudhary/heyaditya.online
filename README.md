@@ -1,7 +1,7 @@
 <h1 align="center">Aditya Choudhary</h1>
 
 <p align="center">
-  <strong>Web Developer · Performance Marketer</strong><br>
+  <strong>Developer· Data Analyst · Performance Marketer</strong><br>
   Building responsive digital experiences and helping the right people find them.
 </p>
 
@@ -16,39 +16,11 @@
 
 ## About Me
 
-I'm Aditya Choudhary, a web developer and performance marketer based in **Patna, India**. My work brings together front-end development, digital marketing, analytics, and user experience.
+I'm Aditya Choudhary, a web developer, data analyst and performance marketer based in **India**. My work brings together front-end development, digital marketing, analytics, and user experience.
 
 I enjoy building responsive interfaces, solving problems through code, and looking beyond the website itself: how people discover a business, what makes them stay, and what encourages them to take action.
 
 My background includes front-end development, software development, social media campaigns, and data analytics training.
-
-## Experience
-
-- **Front-End Development | Mania Group of Technology, Patna**  
-  *2023 – Present*  
-  Work with HTML, CSS, JavaScript, and Bootstrap to develop responsive user interfaces and improve front-end components.
-
-- **Software Development | Tequed Labs, Bangalore (Remote)**  
-  *2021 – 2022*  
-  Worked with a software development team and gained experience with Java, SQL, collaborative development, and software design.
-
-- **Social Media Team | ActionAid India**  
-  *2020 – 2021*  
-  Contributed to social media campaigns focused on awareness and fundraising during the COVID-19 pandemic.
-
-## Education
-
-- **Master of Computer Applications (MCA)** | 2022 – 2024  
-  Lalit Narayan Mishra Institute of Economic Development and Social Change, Patna
-
-- **Bachelor of Computer Applications (BCA)** | 2018 – 2021  
-  Lalit Narayan Mishra Institute of Economic Development and Social Change, Patna
-
-- **Intermediate** | 2016 – 2018  
-  R. P. S. College, Patna
-
-- **Matriculation** | 2016  
-  St Albert's High School, Patna
 
 ## Certifications
 
